@@ -29,8 +29,9 @@ desktop environment can be installed.
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 
 %files
+%dir /etc/regolith
 %config(noreplace) /etc/regolith/version
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 4.11.0-1
+* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 4.11.0-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
