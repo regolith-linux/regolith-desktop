@@ -12,6 +12,14 @@ BuildArch:      noarch
 BuildRequires:  make
 
 Requires:       regolith-desktop-session
+Recommends:     gvfs-mtp
+Recommends:     gvfs-gphoto2
+Recommends:     gvfs-afc
+Recommends:     gvfs-smb
+Recommends:     gvfs-archive
+Recommends:     gvfs-afp
+Recommends:     gvfs-nfs
+Recommends:     papers
 Provides:       regolith-desktop-meta
 
 %description
