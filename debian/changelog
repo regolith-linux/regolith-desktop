@@ -1,3 +1,12 @@
+regolith-desktop (4.11.0-1) jammy; urgency=medium
+
+  [ Joseph Moon ]
+  * Add Fedora packaging (RPM spec and COPR build) (#1175)
+  * fedora: recommend the gvfs backends and a PDF viewer, as Debian's dependency chain does
+  * fedora: build with Packit (PR checks, unstable on push, testing on release)
+
+ -- Regolith Linux <regolith.linux@gmail.com>  Wed, 30 Dec 2026 08:39:29 -0800
+
 regolith-desktop (4.11.0) jammy; urgency=medium
 
   [ Carlos Fernandez Sanz ]
